@@ -5,3 +5,10 @@ I have created a page that describes the product Samsung Galaxy Z Fold 8 Ultra. 
 # Pages
 - Product details (index.html)
 - Order form (order.html)
+
+## Links
+- GitHub Repository: []
+- Live Deployment: []
+
+## Disclaimer
+This is a student project created for educational purposes and is not an official or affiliated website.
